@@ -1,0 +1,70 @@
+  /* universal selector  */
+  /* * {
+      color: green;
+  } */
+
+  body {
+      padding: 0;
+      margin: 0;
+  }
+
+  /* tag selector */
+  h1 {
+      color: rgb(234, 44, 26);
+      font-size: 55px;
+      margin: 0;
+  }
+
+  p {
+      color: #0f6b0a;
+      font-size: 15px;
+  }
+
+  .main-container {
+      /* background-image: linear-gradient(to bottom, rgb(228, 222, 222), rgb(119, 158, 119), rgb(171, 105, 105), rgb(242, 242, 34)); */
+      background: linear-gradient(0deg in oklch, oklch(76.53% 0.1575 52.90) 0.0%, oklch(76.08% 0.1574 50.12) 3.2%, oklch(75.47% 0.1580 46.36) 6.5%, oklch(74.74% 0.1595 41.86) 9.7%, oklch(73.93% 0.1624 36.90) 12.9%, oklch(73.08% 0.1667 31.73) 16.1%, oklch(72.23% 0.1725 26.61) 19.4%, oklch(71.37% 0.1790 21.48) 22.6%, oklch(70.47% 0.1875 15.90) 25.8%, oklch(69.52% 0.1971 10.08) 29.0%, oklch(68.55% 0.2070 4.26) 32.3%, oklch(67.58% 0.2159 358.67) 35.5%, oklch(66.62% 0.2231 353.52) 38.7%, oklch(65.71% 0.2277 349.07) 41.9%, oklch(64.88% 0.2310 345.36) 45.2%, oklch(64.09% 0.2332 342.10) 48.4%, oklch(63.26% 0.2342 338.97) 51.6%, oklch(62.35% 0.2339 335.66) 54.8%, oklch(61.28% 0.2323 331.84) 58.1%, oklch(59.97% 0.2293 327.23) 61.3%, oklch(58.26% 0.2237 321.83) 64.5%, oklch(56.28% 0.2161 315.90) 67.7%, oklch(54.25% 0.2076 309.70) 71.0%, oklch(52.37% 0.1993 303.51) 74.2%, oklch(50.87% 0.1922 297.60) 77.4%, oklch(49.93% 0.1873 292.21) 80.6%, oklch(49.62% 0.1844 286.89) 83.9%, oklch(49.77% 0.1828 281.55) 87.1%, oklch(50.21% 0.1820 276.44) 90.3%, oklch(50.76% 0.1818 271.84) 93.5%, oklch(51.27% 0.1817 267.98) 96.8%, oklch(51.56% 0.1814 265.12) 100.0%);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: scroll;
+      background-color: aqua;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+  .image {
+      width: 300px;
+      height: 300px;
+      border-color: red;
+      border-width: 5px;
+      border-style: double;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      padding: 12px;
+  }
+
+  span {
+      color: gray;
+  }
+
+  .span2 {
+      width: 10px;
+  }
+
+  .sub-container {
+      width: 50%;
+  }
+
+  .container {
+      height: 100vh;
+      display: flex;
+      align-items: flex-end;
+  }
+
+  .item {
+      border: 3px solid #000;
+      height: 100px;
+      width: 100px;
+  }
