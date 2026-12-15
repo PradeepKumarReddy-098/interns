@@ -1,7 +1,8 @@
   /* universal selector  */
-  /* * {
-      color: green;
-  } */
+  * {
+      padding: 0;
+      margin: 0;
+  }
 
   body {
       padding: 0;
@@ -67,4 +68,26 @@
       border: 3px solid #000;
       height: 100px;
       width: 100px;
+  }
+
+  .unorder-list {
+      list-style: none;
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+  }
+
+  .navbar {
+      background-color: brown;
+      padding: 10px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+  }
+
+  .sign-up-btn {
+      background-color: rgb(110, 110, 244);
+      padding: 10px;
+      border-radius: 12px;
+      color: #ffffff;
   }
