@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Dark and Light Mode</title>
+
+    <style>
+      /* Light mode (normal look) */
+      body {
+        background-color: white;
+        color: black;
+        font-family: Arial;
+        text-align: center;
+        padding-top: 50px;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      /* Dark mode (used only when body has class "dark") */
+      body.dark {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My First Web Page</h1>
+    <p>This page can switch between light mode and dark mode.</p>
+
+    <button id="modeBtn" onclick="changeMode()">Dark Mode</button>
+
+    <script>
+      // 1. Find the button on the page (DOM)
+      let button = document.getElementById("modeBtn");
+
+      // 2. A function that runs when the button is clicked
+      function changeMode() {
+        // Add or remove the "dark" class on the body
+        document.body.classList.toggle("dark");
+
+        // Change the button text
+        if (document.body.classList.contains("dark")) {
+          button.textContent = "Light Mode";
+        } else {
+          button.textContent = "Dark Mode";
+        }
+      }
+    </script>
+  </body>
+</html>

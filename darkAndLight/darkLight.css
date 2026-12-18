@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    height: 100vh;
+    text-align: center;
+    padding: 200px;
+}
+
+.light {
+    background-color: #ffffff;
+    color: black;
+    height: 80vh;
+}
+
+.dark {
+    background-color: black;
+    color: antiquewhite;
+}
+
+p {
+    margin-top: 10px;
+}
+
+.mode-btn {
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
