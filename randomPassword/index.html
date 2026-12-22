@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1>Password Generator</h1>
+
+      <div id="result">Click Generate</div>
+      <p id="strength"></p>
+
+      <label
+        >Length: <input type="number" id="length" min="4" max="30"
+      /></label>
+      <label><input type="checkbox" id="upper" /> Uppercase (A-Z)</label>
+      <label><input type="checkbox" id="numbers" /> Numbers (0-9)</label>
+      <label><input type="checkbox" id="symbols" /> Symbols (!@#$)</label>
+
+      <button id="generateBtn">Generate</button>
+
+      <h3>History</h3>
+      <ul id="history"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
