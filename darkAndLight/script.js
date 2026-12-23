@@ -202,3 +202,116 @@
 // let count = 1;
 
 // const timderId = setInterval(xyz, 2000);
+
+// console.log("1.Logging");
+// console.log("2.Logging");
+// console.log("3.Logging");
+
+// console.log("1. Logging");
+// setTimeout(() => console.log("2. Logging"), 1000);
+// console.log("3. logging");
+
+// const examResult = new Promise((resolve, reject) => {
+//   const marks = 75;
+
+//   setTimeout(() => {
+//     if (marks >= 50) {
+//       resolve("Student is passed with marks " + marks);
+//     } else {
+//       reject("Failed with " + marks);
+//     }
+//   }, 2000);
+// });
+
+// examResult
+//   .then((msg) => console.log(msg))
+//   .catch((err) => console.log(err))
+//   .finally(() => console.log("promis complected"));
+
+// console.log("todo some other work");
+
+// fetch("https://jsonplaceholder.typicode.com/users/1")
+//   .then((abc) => abc.json())
+//   .then((data) => console.log(data))
+//   .catch((err) => console.log(err))
+//   .finally(() => {
+//     console.log("fetch is complected");
+//   });
+
+// const userContainer = document.getElementById("users");
+
+// async function getData() {
+//   try {
+//     const response = await fetch(
+//       "https://jsonplaceholder.typicode.com/users/1",
+//     );
+//     const data = await response.json();
+//     return data;
+//   } catch (error) {
+//     console.log(error);
+//   } finally {
+//     console.log("The fetch is complected");
+//   }
+// }
+
+// const usersData = getData();
+
+// document.createElement("div");
+
+// function counterA() {
+//   let count = 0;
+//   return function () {
+//     count++;
+//     return count;
+//   };
+// }
+
+// const counter1 = counterA();
+// console.log(counter1());
+// console.log(counter1());
+// console.log(counter1());
+// console.log(counter1());
+
+// class Person {
+//   constructor(name, age) {
+//     this.name = name;
+//     this.age = age;
+//   }
+
+//   greet() {
+//     return `Hi i'm ${this.name}`;
+//   }
+
+//   getUserDetails() {
+//     return `User name is ${this.name} and age is ${this.age}`;
+//   }
+// }
+
+// class Student extends Person {
+//   constructor(name, age, rollNo) {
+//     super(name, age);
+//     this.rollNo = rollNo;
+//   }
+
+//   greetStudentDetails() {
+//     return `username is ${this.name} age is ${this.age} and rollNo is ${this.rollNo}`;
+//   }
+
+//   getResult() {
+//     this.writeTheExam();
+//     this.passTheExam();
+//     console.log("Student Get Result");
+//   }
+
+//   writeTheExam() {
+//     console.log("Stuendt write the exame");
+//   }
+
+//   passTheExam() {
+//     console.log("Student Pass the exame");
+//   }
+// }
+
+// const userA = new Student("John", 20, 123);
+// console.log(userA.greet());
+// userA.getResult();

@@ -73,18 +73,18 @@
 
 // marks > 50 ? console.log("Pass") : console.log("Fail");
 
-let user = {
-  name: "john",
-  age: 20,
-  city: "Hyderabad",
-};
+// let user = {
+//   name: "john",
+//   age: 20,
+//   city: "Hyderabad",
+// };
 
-const { name, age } = user;
-console.log(user.name);
-console.log(name);
-console.log(age);
+// const { name, age } = user;
+// console.log(user.name);
+// console.log(name);
+// console.log(age);
 
-let arr = ["red", "blue", "green", "white"];
-let [first, seconde, asdfk] = arr;
+// let arr = ["red", "blue", "green", "white"];
+// let [first, seconde, asdfk] = arr;
 
-console.log(asdfk);
+// console.log(asdfk);
