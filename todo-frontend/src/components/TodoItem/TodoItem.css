@@ -1,0 +1,32 @@
+.list-item {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.done-btn {
+    background-color: green;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+}
+
+.delete-btn {
+    background-color: red;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+}
+
+.todo-item-complected {
+    text-decoration: line-through;
+}
