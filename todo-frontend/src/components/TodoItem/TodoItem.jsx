@@ -1,14 +1,20 @@
 import "./TodoItem.css";
 
-function TodoItem({ data }) {
-  const { text, isComplected } = data;
-  console.log(isComplected);
+function TodoItem({ data, updateTodos, deleteTodo }) {
+  const { id, text, isComplected } = data;
   return (
     <li className="list-item">
       <span className={isComplected ? "todo-item-complected" : ""}>{text}</span>
       <div className="btn-container">
-        <button className="done-btn">Done</button>
-        <button className="delete-btn">Delete</button>
+        <button
+          className={isComplected ? "undo-btn" : "done-btn"}
+          onClick={() => updateTodos(id)}
+        >
+          {isComplected ? "Undo" : "Done"}
+        </button>
+        <button className="delete-btn" onClick={() => deleteTodo(id)}>
+          Delete
+        </button>
       </div>
     </li>
   );

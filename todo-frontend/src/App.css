@@ -1,8 +1,14 @@
+.main {
+  display: flex;
+  justify-content: center;
+}
+
 .app {
   background-color: white;
   width: 400px;
   padding: 25px;
   border-radius: 10px;
+  margin-top: 20px;
 }
 
 .input-row {
