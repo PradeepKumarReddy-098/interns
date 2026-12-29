@@ -1,10 +1,11 @@
-import Navbar from "../components/Navbar/Navbar";
+import Navbar from "../../components/Navbar/Navbar";
+import "./About.css";
 
 function About() {
   return (
     <>
       <Navbar />
-      <div className="App">
+      <div className="about">
         <h1>This is a About page</h1>
         <p>
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque illo

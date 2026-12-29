@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Navbar from "../components/Navbar/Navbar";
-import Header from "../components/Header/Header";
-import TodoItem from "../components/TodoItem/TodoItem";
+import Navbar from "../../components/Navbar/Navbar";
+import Header from "../../components/Header/Header";
+import TodoItem from "../../components/TodoItem/TodoItem";
 
 let todoList = [
   {
